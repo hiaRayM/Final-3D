@@ -6,6 +6,14 @@ The google drawing link: https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hT
 
 My part: UI Manager
 
+
+
+
+
+The problem: player can not jump
+
+I found that In "Player" console always shows that "_isGrounded = false". The operation to find it is to add a debug in the Update method inside the Player class. Thus, I successfully found it and fix it.
+
 ### Milestone 2
 TODO.
 
