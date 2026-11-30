@@ -12,10 +12,16 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+
+https://donghul8-code.itch.io/final-3d-milestone1
+
+all required is fulled, but two personal two suggestions: The map can be made more attractive, and an UI for real-time score display can be added on it.
 
 #### Report 2
-TODO.
+
+https://zukangz.itch.io/final2d
+
+personal sugguestions: Time is too long for us to finished the game. The point UI are not clear also.
 
 ### Milestone 2
 #### Report 1
