@@ -15,7 +15,8 @@ The problem: player can not jump
 I found that In "Player" console always shows that "_isGrounded = false". The operation to find it is to add a debug in the Update method inside the Player class. Thus, I successfully found it and fix it.
 
 ### Milestone 2
-TODO.
+<img width="861" height="822" alt="image" src="https://github.com/user-attachments/assets/25b7474c-b6d3-4f74-85a5-e2120933cf4a" />
+
 
 ## Playtesting Reports
 ### Milestone 1
