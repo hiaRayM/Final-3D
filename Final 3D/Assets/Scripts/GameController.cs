@@ -10,6 +10,14 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameObject _gameOverUI;
     [SerializeField] private TMP_Text _timerText;
     [SerializeField] private TMP_Text _pointsText;
+    [SerializeField] private TMP_Text _commonText;
+    [SerializeField] private TMP_Text _uncommonText;
+    [SerializeField] private TMP_Text _rareText;
+    [SerializeField] private TMP_Text _finalCommonText;
+    [SerializeField] private TMP_Text _finalUncommonText;
+    [SerializeField] private TMP_Text _finalRareText;
+    [SerializeField] private TMP_Text _finalTotalText;
+
     // Add member variables to store references to all of the UI text.
 
     private int _commonPoints;
@@ -71,7 +79,12 @@ public class GameController : MonoBehaviour
         SetGameEnabled(false);
         _gameOverUI.SetActive(true);
 
-        // Update the final score text in the game over UI.
+        int finalTotal = _commonPoints + _uncommonPoints * 2 + _rarePoints * 3;
+
+        _finalCommonText.text = "Common: " + _commonPoints;
+        _finalUncommonText.text = "Uncommon: " + _uncommonPoints;
+        _finalRareText.text = "Rare: " + _rarePoints;
+        _finalTotalText.text = "Total: " + finalTotal;
     }
 
     // ------------------------------------------------------------------------
@@ -89,6 +102,7 @@ public class GameController : MonoBehaviour
     {
         // Using a SWITCH STATEMENT,
         // based on the item's rarity, update the appropriate points variable.
+        Debug.Log("Collected: " + rarity);
         switch (rarity)
         {
             case Rarity.Common: _commonPoints++; break;
@@ -116,8 +130,12 @@ public class GameController : MonoBehaviour
     // ------------------------------------------------------------------------
     private void UpdatePointsText()
     {
-        // Update your points text.
-        int total = _commonPoints + _uncommonPoints + _rarePoints;
+        _commonText.text = $"Common: {_commonPoints}";
+        _uncommonText.text = $"Uncommon: {_uncommonPoints}";
+        _rareText.text = $"Rare: {_rarePoints}";
+
+        // Common×1, Uncommon×2, Rare×3
+        int total = _commonPoints + _uncommonPoints * 2 + _rarePoints * 3;
         _pointsText.text = $"Points: {total}";
     }
 }

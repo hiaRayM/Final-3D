@@ -56,7 +56,7 @@ public class Collectable : MonoBehaviour
         // Add a force to the rigidbody to make it fly upwards.
         _rigidbody.AddForce(Vector3.up * 3f, ForceMode.Impulse);
 
-        // 通知计分 UI 移除一件
+        
         _gameController.RemoveItem(_rarity);
         // Tell the UI that we removed this item.
 
