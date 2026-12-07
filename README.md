@@ -17,6 +17,7 @@ I found that In "Player" console always shows that "_isGrounded = false". The op
 ### Milestone 2
 <img width="861" height="822" alt="image" src="https://github.com/user-attachments/assets/25b7474c-b6d3-4f74-85a5-e2120933cf4a" />
 
+One technical issue was that the Gecko NPC (NavMeshAgent) did not move. In NPC.cs, Update() was missing _navAgent.SetDestination(GetPositionAwayFromPlayer()); adding this call let the agent run away from the player. Another issue was that all items scored 1 point, so I fixed GameController.cs to weight them as _commonPoints + _uncommonPoints * 2 + _rarePoints * 3 in UpdatePointsText() and EndGame().
 
 ## Playtesting Reports
 ### Milestone 1
@@ -34,10 +35,16 @@ personal sugguestions: Time is too long for us to finished the game. The point U
 
 ### Milestone 2
 #### Report 1
-TODO.
+
+https://donghul8-code.itch.io/final-3d-milestone2
+
+The requirements is all finished by him: My suggestion: the color of the house is disappeared and the environment is not so attractive. 
 
 #### Report 2
-TODO.
+
+https://zukangz.itch.io/final2d
+
+personal sugguestions: Time is too long for us to finished the game. The point UI are not clear also.
 
 ## Open-Source Assets
 - [Ground textures and skybox](https://assetstore.unity.com/packages/3d/environments/landscapes/mountain-stylized-fantasy-environment-307488)
